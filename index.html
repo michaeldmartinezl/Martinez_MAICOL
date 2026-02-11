@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PhoneMash — Ranking de Innovación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>📱 PhoneMash</h1>
+      <p>Ranking inteligente de innovación en marcas de celulares</p>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+
+    <section class="card">
+      <h2>⚙ Configuración</h2>
+
+      <label>Perfil</label>
+      <select id="segmentSelect"></select>
+
+      <label>Contexto de Innovación</label>
+      <select id="contextSelect"></select>
+
+      <div class="row">
+        <button id="btnNewPair" class="btn-outline">Nuevo duelo</button>
+        <button id="btnReset" class="btn-danger">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="card highlight">
+      <h2>🗳 Vota</h2>
+      <p id="question" class="question">—</p>
+
+      <div class="duel">
+        <button id="btnA" class="pick">
+          <span class="badge">A</span>
+          <span id="labelA">—</span>
+        </button>
+
+        <button id="btnB" class="pick">
+          <span class="badge">B</span>
+          <span id="labelB">—</span>
+        </button>
+      </div>
+
+      <div class="row">
+        <button id="btnExport" class="btn-outline">Exportar votos</button>
+        <button id="btnShowTop" class="btn-primary">Ver Top 10</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🏆 Ranking Innovación</h2>
+      <div id="topBox" class="topbox"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Algoritmo A/B + Elo | Diseño Verde Edition</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
